@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tashkent City - Day 1 Tourist Map</title>
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="kicker">Priority 1 · Tashkent City</div>
+      <h1>Day 1 Route</h1>
+      <p class="subtitle">
+        Historic Tashkent, museums, bazaars, Islamic architecture and Uzbek everyday life.
+      </p>
+
+      <div class="route-box">
+        <strong>Suggested order</strong>
+        <ol>
+          <li>Hazrati Imam Complex</li>
+          <li>Chorsu Bazaar</li>
+          <li>Kukeldash Madrasah</li>
+          <li>State Museum of Applied Arts</li>
+        </ol>
+      </div>
+
+      <div id="cards"></div>
+    </aside>
+
+    <main id="map"></main>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
